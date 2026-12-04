@@ -1,2 +1,2 @@
-# Misted UI
-Mist UI is a Linux DE written in Rust. (soon)
+# Kiwic UI🥝
+Kiwic UI is a Linux DE written in Rust. (soon)
