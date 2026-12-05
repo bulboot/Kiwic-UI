@@ -1,3 +1,3 @@
-<img width="2100" height="1500" alt="Kiwic UI logotype" src="https://github.com/user-attachments/assets/7846a9e9-228e-4a6e-abd4-9c60782770b1" />
+<img width="681" height="216" alt="Kiwic-UI logotype" src="https://github.com/user-attachments/assets/e90193e9-69ee-42d5-95b3-ac30b71f1da0" />
 # Kiwic UI🥝
 Kiwic UI is a Linux DE written in Rust. (soon)
